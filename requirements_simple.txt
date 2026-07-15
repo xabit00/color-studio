@@ -1,0 +1,15 @@
+numpy 
+scipy 
+opencv-python 
+Pillow 
+PySide6 
+scikit-image 
+scikit-learn 
+colour-science 
+rawpy 
+av 
+pyqtgraph 
+click 
+python-dotenv 
+loguru 
+tqdm 
